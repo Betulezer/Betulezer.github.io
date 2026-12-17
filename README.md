@@ -1,85 +1,86 @@
-# LATE-FOR-LAB
-It's a game you try to not late lab class.
 # Late for Lab: Betül's Işık Campus Run
 
-Link: [LİNK BURAYA]
-Hazırlayan: Betül Ezer · 25MISY1101
+A game where you try not to be late for lab class.
 
-![Oyundan ekran görüntüsü](<img width="934" height="436" alt="Ekran görüntüsü 2026-12-17 233555" src="https://github.com/user-attachments/assets/e0542713-e841-410b-a291-f57b0a052fcf" />)
+**Play:** [index (1).html](<index (1).html>)
+**Made by:** Betül Ezer · 25MISY1101
 
-## Fikir
+<img width="934" height="436" alt="Screenshot from the game" src="https://github.com/user-attachments/assets/e0542713-e841-410b-a291-f57b0a052fcf" />
 
-*Late for Lab*, Şile kampüsünde derse geç kalan bir öğrencinin koşusunu anlatan, tarayıcıda oynanan 3B bir sonsuz koşu (endless runner) oyunu. Oyun, kampüs hayatını bilen öğrenciler için yapıldı: güvenlik kapısı, kulüp fuarı standları, vize haftası, devamsızlık sınırı ve servis kaçırma derdi oyunun kendisi. Oyunu farklı kılan şey, sıradan bir koşu oyunu yerine iki aşamalı küçük bir hikâye anlatması: 1. aşamada Bilgisayar Laboratuvarı'na yetişip sıraya oturuyorsun, 2. aşamada laboratuvardan çıkıp servise koşuyorsun.
+## Concept
 
-## İmza etkileşimi
+*Late for Lab* is a 3D endless runner, played in the browser, about a student running across the Şile campus because she's late for class. It's made for students who know campus life: the security gate, club fair booths, midterm week, the absence limit and the fear of missing the shuttle are the game itself. What sets it apart from an ordinary runner is that it tells a small two-stage story: in Stage 1 you make it to the Computer Lab and take your seat, and in Stage 2 you leave the lab and run for the shuttle.
 
-Ziyaretçinin hatırlayacağı an **"Absence Lives" (devamsızlık hakkı) sistemi** ve **laboratuvara giriş sahnesi**.
+## Signature interaction
 
-- Oyuncunun 2 devamsızlık hakkı var. Bir engele çarpınca bir kalp gider, kamera sarsılır ve ekranda sallanan bir **"ATTENDANCE – ABSENT – WARNING!"** yoklama kâğıdı belirir. İki hak da biterse yoklama kâğıdı karakterin önüne süzülür ve oyun "FAILED!" ekranıyla biter.
-- 1400 metreyi tamamlayınca kontrol oyuncudan alınır: karakter binaya girer, dış cephe kaybolur, sınıfın içi (sıralar, bilgisayarlar, beyaz tahta) görünür ve Betül boş sıraya oturur. Hoca "Right on time, Betül!" der.
-- Yol boyunca karşılaşılan hocalar konuşma balonlarıyla uyarıyor; son hoca 300 metre kala bir **kalkan** veriyor (bir sonraki çarpmayı engelliyor).
-- Toplanan kahveler bir **gardırop / mağaza** ekranında harcanıyor: şapka, tişört, çanta ve sweatshirt satın alınıp karakterin üzerinde 3B olarak görülebiliyor.
+The moments players remember are the **"Absence Lives" system** and the **lab entrance scene**.
 
-**Nasıl çalışıyor:** Karakter 3 şerit üzerinde koşuyor. `← →` / `A D` şerit değiştirir, `↑` / `W` / `Space` zıplar, `↓` / `S` kayar; mobilde kaydırma (swipe) hareketiyle oynanır. Engeller üç tip: alçak bank (zıpla), yüksek "CLUB FAIR" pankartı (kay) ve "MIDTERM WEEK" duvarı (şerit değiştir). Hız mesafe arttıkça yükselir, engeller sıklaşır. Çarpışma kontrolü her karede 4 küçük adımda yapılıyor; böylece hızlanınca karakter engelin "içinden geçmiyor".
+- The player has 2 absence rights. Hitting an obstacle costs a heart, the camera shakes, and a swinging **"ATTENDANCE – ABSENT – WARNING!"** attendance sheet appears on screen. When both are gone, the attendance sheet floats in front of the character and the game ends with a "FAILED!" screen.
+- After 1,400 meters, control is taken away from the player: the character walks into the building, the exterior fades out, the classroom interior (desks, computers, whiteboard) appears, and Betül sits down at an empty desk. The instructor says, "Right on time, Betül!"
+- Instructors along the way warn you in speech bubbles; the last one hands you a **shield** 300 meters before the finish (it blocks the next hit).
+- Collected coffees are spent in a **wardrobe / shop** screen: hats, T-shirts, bags and sweatshirts can be bought and are shown on the character in 3D.
 
-## Görsel dil
+**How it works:** The character runs on 3 lanes. `← →` / `A D` changes lanes, `↑` / `W` / `Space` jumps, `↓` / `S` slides; on mobile it's played with swipes. There are three obstacle types: a low bench (jump), a tall "CLUB FAIR" banner (slide), and a "MIDTERM WEEK" wall (change lanes). Speed increases with distance and obstacles get denser. Collision is checked in 4 small sub-steps every frame, so the character doesn't "pass through" obstacles at high speed.
 
-- **Tarz:** Low-poly, düz gölgelendirmeli (flat shading) ve oyuncak gibi duran bir 3B dünya; arayüzde kalın koyu kenarlıklı, gölgesi kaydırılmış "sticker" kartlar. Bu tarzı seçtim çünkü sabah telaşını eğlenceli ve sıcak göstermek istedim; ayrıca az poligonlu modeller tarayıcıda telefonda bile akıcı çalışıyor.
-- **Renkler:**
-  | Renk | Hex | Kullanım |
+## Visual language
+
+- **Style:** A low-poly, flat-shaded, toy-like 3D world; the UI uses "sticker" cards with thick dark outlines and offset shadows. I chose this style because I wanted the morning rush to feel fun and warm, and low-poly models run smoothly in the browser, even on phones.
+- **Colors:**
+
+  | Color | Hex | Used for |
   |---|---|---|
-  | Gün doğumu şeftalisi | `#f3a183` | Gökyüzü, sis, arka plan |
-  | Koyu mürdüm | `#2b2545` | Yazılar, kenarlıklar, kart gölgeleri |
-  | Krem | `#fff8ee` | Kartlar, kâğıtlar |
-  | Gül pembesi | `#d9567a` | Başlık, kalpler, çanta, çatı |
-  | Güneş sarısı | `#ffd86b` | Ana buton, karakterin üstü, servis |
-  | Lacivert | `#004489` | Kampüs vurguları, mağaza ürünleri |
-  | Nane yeşili | `#3dffa2` | İkinci buton, ekranlar, pankart |
-  | Çimen yeşili | `#8fae6b` | Zemin |
-  | Kum | `#d9c3a5` | Kampüs yolu |
-- **Yazı tipi:** Harici font yüklemedim; `ui-rounded, "Trebuchet MS", system-ui` sistem yazı tipleri kullanılıyor (yuvarlak ve samimi görünüm için).
-- **Görsellerimi nasıl ürettim:** Oyunda indirilmiş görsel eğitmen kartlarında kullanılanlar. Karakterler, binalar, ağaçlar, güvenlik kapısı, sınıf ve servis tamamen kodla, Three.js'in temel şekilleriyle (kutu, silindir, küre, koni) oluşturuldu. Tabelalar ve yoklama kâğıdı gibi yazılı yüzeyler Canvas 2D ile çizilip dokuya (texture) çevrildi.
-  - Kullandığım araç: [Gemini]
-  - Stil cümlem: [Oyun karakteri gibi olsun]
-  - Örnek prompt: [emre özkan bu buna göre oyunda bu karakteri değiştir ve oyuna oyuncu kartı sekmesi açıp özelliklerini göster ]
+  | Sunrise peach | `#f3a183` | Sky, fog, background |
+  | Deep plum | `#2b2545` | Text, outlines, card shadows |
+  | Cream | `#fff8ee` | Cards, paper |
+  | Rose pink | `#d9567a` | Title, hearts, bag, roof |
+  | Sun yellow | `#ffd86b` | Primary button, character's top, shuttle |
+  | Navy | `#004489` | Campus accents, shop items |
+  | Mint green | `#3dffa2` | Secondary button, screens, banner |
+  | Grass green | `#8fae6b` | Ground |
+  | Sand | `#d9c3a5` | Campus path |
 
-## Teknolojiler ve kütüphaneler
+- **Typography:** No external fonts are loaded; it uses the system fonts `ui-rounded, "Trebuchet MS", system-ui` for a rounded, friendly look.
+- **How I made the visuals:** The only downloaded images in the game are the ones used on the instructor cards. Characters, buildings, trees, the security gate, the classroom and the shuttle are built entirely in code from Three.js primitives (box, cylinder, sphere, cone). Text surfaces such as signs and the attendance sheet are drawn with Canvas 2D and turned into textures.
+  - Tool I used: Gemini
+  - My style sentence: "Make it look like a game character"
+  - Example prompt: "This is Emre Özkan — change this character in the game to match, and add a player card tab to the game that shows their attributes."
 
-| Teknoloji | Sitemde ne yapıyor? |
+## Technologies and libraries
+
+| Technology | What it does in the project |
 |---|---|
-| **HTML5 / CSS3** | Başlangıç ekranı, HUD (kalpler, kahve sayısı, ilerleme çubuğu, kampüs mini haritası), gardırop/mağaza ve bitiş ekranları |
-| **JavaScript (ES Modules)** | Oyun döngüsü, şerit/zıplama/kayma fiziği, çarpışma kontrolü, engel üretimi, aşama ve hikâye akışı |
-| **Three.js 0.160** (jsDelivr CDN, `importmap`) | 3B sahne, kamera, ışıklar (gün ışığı + gölgeler), sis, tüm modeller ve kamera geçişleri |
-| **Canvas 2D API** | Tabela, isim etiketi ve yoklama kâğıdı yazılarını çizip Three.js dokusuna çeviriyor |
-| **Web Audio API** | Zıplama, çarpma, kahve toplama ve kazanma seslerini dosya kullanmadan, osilatörle anlık üretiyor |
-| **Pointer Events** | Mobilde kaydırma hareketini algılayıp şerit değiştirme / zıplama / kaymaya çeviriyor |
+| **HTML5 / CSS3** | Start screen, HUD (hearts, coffee count, progress bar, campus mini-map), wardrobe/shop and end screens |
+| **JavaScript (ES Modules)** | Game loop, lane/jump/slide physics, collision detection, obstacle spawning, stage and story flow |
+| **Three.js 0.160** (jsDelivr CDN, `importmap`) | 3D scene, camera, lights (daylight + shadows), fog, all models and camera transitions |
+| **Canvas 2D API** | Draws sign, name tag and attendance sheet text and converts it into Three.js textures |
+| **Web Audio API** | Generates jump, hit, coffee pickup and win sounds on the fly with oscillators, no audio files |
+| **Pointer Events** | Detects swipes on mobile and turns them into lane change / jump / slide |
 
-Site tek bir `index.html` dosyasından oluşuyor; derleme (build) adımı yok.
+The whole site is a single `index.html` file; there is no build step.
 
-## Yapay zekâ ile nasıl çalıştım
+## How I worked with AI
 
-- **Kullandığım araçlar:** [ARAÇLAR]
-- **En çok işe yarayan üç prompt:**
-  1. [YUKARIDAKİ KODA BU DEDİĞİM ÖZELLİKLERİ EKLE https://web.meozkan.com/hafta/12 sitesindeki şile hikayelerini oyununun grafiğini kullanarak tample run tarzında bir oyun tasarla oyunun konsepti emre hocanın verdiği web design an programming dersinin labına yetişmeye çalışan bir öğrenci oyun okulun giriş kapısından başlıycak ve sonunda bilgisayar labına giriş yapıcak oyuna hocalarda ekleyeceksin lab hocası emre özkan sınıfın kapısında bekleyen ve derse yetişmeye çalışırken dersi veren habibe aktayda salı gğnkü derse gelmen için uyarıcak şahin hoca da yolda geç kaldığın için kızacak dersin devamsızlığı 2 bunu bir can gibi kullan başarısız gidişte bu candan düşsün yeni bölümde de dersten çıkıp shutle ı yakalasın OKUL MAPİNİ KULLAN ]
-  2. [habibe hoca beyaz tenli olucak oyundaki ana karakter betül ve kız beyaz tenli.çarptıktan sonraki attandence kağıdı görüş açısını kapatmasın karakterimizi hala görebilelim .https://share.google/8Ob97HBnExfEuDIE4 bu görseldeki gibi olucak giriş kapısı öğrenci güvenlikten girdikten sonra koşmaya başlıycak .ilk bölümün sonunda bilgisayar labına giriş yapıp sıraya otursun sonra labdan çıkıp shutle a koşsun.shutle bölümünde şevval terzi koş yetişemezsek 139T mi yapsak desin ingilizce olarak bunlarıda ekle]
-  3. [ek olarak da kızın saçları üst kısımdan ayrılmış gibi o dümdüz insin ve kapıyı attığım oyundaki gibi daha görkemli yap daha güzel olur. topladığımız kahvelerle aldıklarımızı giyip seçebilelim ek bir bölüm yap kıyafet dolabı tarzı çorap tişört sweat hırka gibi giriş sekmesinde. ve kapak biraz daha güzel olsun çok basite kaçılmış gibi duruyor
-- **Ajanın yanlış yaptığı ve benim düzelttiğim bir şey:** [karakter oturduğunda ayakları ters kapanıyordu]
-- **İlk hâlden son hâle yaptığım en önemli tasarım değişikliği ve nedeni:** [Okulun giriş kapısımım değişmesi ve karakterlerin daha gerçekçi olması,başta cinsiyetleri algılamadı karakterler siyahiydi güvenlik kapısını yapamayıp direkt içerden başlatıyordu]
-- **Yapay zekânın önerdiği ama kabul etmediğim bir şey ve nedeni:** [AÇIKLAMA] ]
+- **Tools I used:** Gemini — for writing and updating the game code, and for designing the characters and instructor cards.
+- **The three most useful prompts:**
+  1. "Add the features I describe to the code above. Using the graphics from the Şile stories on https://web.meozkan.com/hafta/12, design a Temple Run–style game. The concept: a student trying to make it to the lab of the Web Design and Programming course taught by Emre Hoca. The game starts at the school's main gate and ends with entering the computer lab. Add instructors too: lab instructor Emre Özkan waits at the classroom door; Habibe Aktay, who teaches the course, warns you to come to Tuesday's class while you're trying to make it; and Şahin Hoca gets angry on the way because you're late. The course allows 2 absences — use them like lives, and lose one on each failed run. In the new stage, she leaves class and catches the shuttle. USE THE SCHOOL MAP."
+  2. "Habibe Hoca should be fair-skinned; the main character in the game is Betül, a fair-skinned girl. After a crash, the attendance sheet shouldn't block the view — we should still be able to see our character. [link] The entrance gate should look like the one in this image: the student passes through security and then starts running. At the end of the first stage she enters the computer lab and sits down at a desk, then leaves the lab and runs to the shuttle. In the shuttle stage, Şevval Terzi should say 'Run! If we don't make it, should we take the 139T?' — add these in English too."
+  3. "Also, the girl's hair looks split from the top — make it fall straight, and make the gate grander like in the game I sent, it'll look better. Let us wear and choose what we buy with the coffees we collect — add an extra section like a wardrobe on the start screen with socks, T-shirts, sweatshirts and cardigans. And make the cover a bit nicer, it looks too plain."
+- **Something the agent got wrong that I fixed:** When the character sat down, her legs folded the wrong way.
+- **The most important design change from the first version to the last, and why:** Changing the school's entrance gate and making the characters more realistic. At first the AI didn't pick up the characters' genders, made the characters Black, and couldn't build the security gate, so the game started directly inside the campus.
+- **Something the AI suggested that I didn't accept, and why:** The AI suggested turning it into a classic endless runner with no finish line, where you just chase a high score. I didn't accept it because the whole point of the game is the story: Betül has to actually make it to the lab, sit down at her desk, and then run to catch the shuttle. Without a finish, that story would be lost.
 
-## Zorluklar ve öğrendiklerim
+## Challenges and what I learned
 
-- **Hızlanınca çarpışmanın kaçması:** Karakter hızlandığında bir karede engelin üstünden atlayabiliyordu. Her kareyi 4 küçük adıma bölerek çarpışmayı her adımda kontrol ettim.
-- **Sonsuz yol hissi:** Yolu sonsuz uzunlukta yapmak yerine zemini karakterle birlikte taşıdım; geride kalan ağaç ve binaları ileriye geri gönderdim. Böylece sahnede hep az sayıda nesne var ve oyun akıcı kalıyor.
-- **Sınıfa giriş sahnesi:** Kontrolü oyuncudan alıp karakteri yürütmek, döndürmek ve oturtmak, kamerayı da yumuşakça içeri almak için ayrı bir oyun durumu (`entering_lab`) yazmam gerekti.
-- **Tekrar deneme kuralı:** Bir aşamayı tekrar oynarken o aşamada toplanan kahvelerin silinmesi gerekiyordu; aşama başındaki kahve sayısını saklayarak çözdüm.
-  
+- **Missed collisions at high speed:** When the character sped up, it could skip over an obstacle in a single frame. I split each frame into 4 small steps and checked for collisions at every step.
+- **The feeling of an endless road:** Instead of making the road infinitely long, I moved the ground along with the character and sent trees and buildings that fell behind back to the front. That way there are always only a few objects in the scene and the game stays smooth.
+- **The classroom entrance scene:** Taking control away from the player to walk, turn and seat the character — and smoothly move the camera inside — required a separate game state (`entering_lab`).
+- **Retry rule:** When replaying a stage, the coffees collected during that stage had to be removed; I solved this by saving the coffee count at the start of each stage.
 
-## Kaynaklar ve lisanslar
+## Sources and licenses
 
-- **Three.js** — https://threejs.org · MIT Lisansı (jsDelivr CDN üzerinden yükleniyor)
-- **Yazı tipleri:** Harici font yok; cihazın sistem yazı tipleri kullanılıyor.
-- **İkonlar:** Arayüzdeki ikonlar (☕ ❤️ 👕 🧢 🎒 🧥) cihazın kendi emoji yazı tipinden geliyor.
-- **3B modeller:** Hepsi kodla oluşturuldu, harici model yok.
-- **Sesler:** Hepsi Web Audio API ile anlık üretiliyor, ses dosyası yok.
-- **Görseller:** geminiyle eğitmen kartı görselleri; kalan görseller sahte,kodla üretildi.
+- **Three.js** — https://threejs.org · MIT License (loaded via the jsDelivr CDN)
+- **Fonts:** No external fonts; the device's system fonts are used.
+- **Icons:** The UI icons (☕ ❤️ 👕 🧢 🎒 🧥) come from the device's own emoji font.
+- **3D models:** All built in code; no external models.
+- **Sounds:** All generated on the fly with the Web Audio API; no audio files.
+
